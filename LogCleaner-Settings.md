@@ -7,7 +7,7 @@
 | 3: | The way the settings are displayed. Take a look at the images above. |
 | 4: | Here you can set the logging level - which kind of log messages shall be logged. |
 | 5: | If you want to have LogCleaner info messages being logged choose yes (e.g. duplicate deletings, cron jobs etc.) |
-| 6: | Cell 1, Row 2 |
+| 6: | Daily automatic deletion of duplicates is possible |
 | 7: | Cell 1, Row 2 |
 | 8: | Cell 1, Row 2 |
 | 9: | Cell 1, Row 2 |
