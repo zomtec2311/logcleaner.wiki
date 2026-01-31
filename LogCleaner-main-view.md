@@ -1,4 +1,15 @@
-<img width="1203" height="649" alt="lc-main" src="https://github.com/user-attachments/assets/651803b4-a9a8-4b41-8374-42704e1b8f2c" />
+
+
+|     | <img width="1203" height="649" alt="lc-main" src="https://github.com/user-attachments/assets/651803b4-a9a8-4b41-8374-42704e1b8f2c" />      |
+| -------------------------: | :----------- |
+|  1:  |  blabla  |
+|  2:  |  blabla  |
+|  3:  |  blabla  |
+|  4:  |  blabla  |
+|  5:  |  blabla  |
+|  6:  |  blabla  |
+|  7:  |  blabla  |
+|  8:  |  blabla  |
 
 <img width="31" height="38" alt="lc-showdetail" src="https://github.com/user-attachments/assets/a09a8325-48b7-4715-90c2-91e210073b39" />
 <img width="29" height="48" alt="lc-delete" src="https://github.com/user-attachments/assets/d041d21f-1b6e-4524-b5f1-1b6af039a3f4" />
