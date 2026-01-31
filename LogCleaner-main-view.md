@@ -1,8 +1,8 @@
 
 
-|     | <img width="1203" height="649" alt="lc-main" src="https://github.com/user-attachments/assets/651803b4-a9a8-4b41-8374-42704e1b8f2c" />      |
+|     | <img width="800" alt="lc-main" src="https://github.com/user-attachments/assets/651803b4-a9a8-4b41-8374-42704e1b8f2c" />      |
 | -------------------------: | :----------- |
-|  1:  |  blabla  |
+|  1:  |  Via the gear icon you can reach the LogCleaner settings  |
 |  2:  |  blabla  |
 |  3:  |  blabla  |
 |  4:  |  blabla  |
