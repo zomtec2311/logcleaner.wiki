@@ -1,4 +1,4 @@
-| settings accordion      | settings modal      |
+| settings accordion&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;settings modal      |
 | -------------------------: | :----------- |
 | <img width="400" alt="lc-settings-accordion" src="https://github.com/user-attachments/assets/95665b3a-fc5d-4648-b979-08eec8282941" /> | <img width="550" alt="lc-settings-modal" src="https://github.com/user-attachments/assets/e8bac259-56f8-42a4-a4bc-7ab2921c4d6c" /> |
 |  | description: |
