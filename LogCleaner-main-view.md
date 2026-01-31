@@ -2,7 +2,7 @@
 
 |     | <img width="800" alt="lc-main" src="https://github.com/user-attachments/assets/651803b4-a9a8-4b41-8374-42704e1b8f2c" />      |
 | -------------------------: | :----------- |
-|  1:  |  Via the gear icon you can reach the LogCleaner settings  |
+|  1:  |  Via the gear icon you can reach the [LogCleaner settings](https://github.com/zomtec2311/logcleaner/wiki/LogCleaner-Settings)  |
 |  2:  |  blabla  |
 |  3:  |  blabla  |
 |  4:  |  blabla  |
