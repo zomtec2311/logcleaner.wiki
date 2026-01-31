@@ -4,8 +4,8 @@
 |  | description: |
 | 1: | This is only an information about the installed LogCleaner version |
 | 2: | Here you can choose in which menu LogCleaner shall appear. Changes are only effective after the next page refresh. |
-| 3: | Cell 1, Row 2 |
-| 4: | Cell 1, Row 2 |
+| 3: | The way the settings are displayed. Take a look at the images above. |
+| 4: | Here you can set the logging level - which kind of log messages shall be logged. |
 | 5: | Cell 1, Row 2 |
 | 6: | Cell 1, Row 2 |
 | 7: | Cell 1, Row 2 |
